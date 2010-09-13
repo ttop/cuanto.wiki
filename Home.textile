@@ -1,6 +1,6 @@
 h1. Introducing Cuanto
 
-Many organizations produce large quantities of automated test results from the regular execution of functional and integrated tests. Cuanto is a tool for storing those test results, organizing them into logical groups, classifying the nature of individual test failures, and analyzing the resulting data to provide useful statistics.
+Many organizations produce large quantities of automated test results from the regular execution of functional and integration tests. Cuanto is a tool for storing those test results, organizing them into logical groups, classifying the nature of individual test failures, and analyzing the resulting data to provide useful statistics.
 
 h2. Technology
 
