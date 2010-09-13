@@ -10,7 +10,7 @@ Cuanto can store results for automated and manual test results. At present it ca
 
 h3. Projects and Groups
 
-Each logical grouping of tests is a Project and multiple Projects can be logically grouped, for instance you might have projects titled “Functional Tests” and “Integration Tests” that are both part of a “My Cool Application” group.  A group view is available to display the most recent test result summary for a group of projects.
+Each logical grouping of tests is a Project and multiple Projects can be logically grouped, for instance you might have projects titled “Client Test Suite” and “Server Test Suite” that are both part of a “My Cool Application” group.  A group view is available to display the most recent test result summary for a group of projects.
 
 !http://ttopzone.com/cuanto/screenshots/group_view.png!
 h3. Test Runs
