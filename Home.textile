@@ -1,1 +1,3 @@
 Welcome to the Cuanto wiki!
+
+[[Introduction to Cuanto]]
