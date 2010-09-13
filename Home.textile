@@ -1,43 +1,50 @@
 h1. Introducing Cuanto
 
-Cuanto is a test results repository and test results analysis application. Many organizations produce large quantities of automated test results from the regular execution of functional and integrated tests. Cuanto is a tool for storing those test results in logical groups, classifying the nature of individual test failures and providing statistic data about the test results.
+Many organizations produce large quantities of automated test results from the regular execution of functional and integrated tests. Cuanto is a tool for storing those test results, organizing them into logical groups, classifying the nature of individual test failures, and analyzing the resulting data to provide useful statistics.
 
 h2. Technology
 
-Cuanto is a web application built using Grails. It uses a SQL database to store data. It has a client API that includes an Ant task for submitting test results to the web application. The web application uses ajax-driven sortable data tables for data display and in-table data entry.
-Test Results Repository
-Cuanto can store results for automated and manual test results. At present it can parse JUnit and TestNG output files. 	
+Cuanto is a web application built using Grails. Test result data is stored in a SQL database. The client API includes an Ant task for submitting test results to the web application. The web application uses ajax-driven sortable data tables for data display and in-table data entry.
+
+h2. Test Results Repository
+
+Cuanto can store both automated and manual test results. Currently it can parse JUnit and TestNG output files. 	
 
 h3. Projects and Groups
 
-Each logical grouping of tests is a Project and multiple Projects can be logically grouped, for instance you might have projects titled “Client Test Suite” and “Server Test Suite” that are both part of a “My Cool Application” group.  A group view is available to display the most recent test result summary for a group of projects.
+Cuanto allows you to aggregate related test runs into a common project, and multiple projects can be logically grouped together. For example, you might have  projects titled “Client Test Suite” and “Server Test Suite” that are both part of a “My Cool Application” group.  A group view is available to display the most recent test result summary for a group of projects.
 
 !http://ttopzone.com/cuanto/screenshots/group_view.png!
+
 h3. Test Runs
 
-Each execution of a project’s tests is called a Test Run. Cuanto will show the history of test runs for a given project, including data such as the number of tests executed, passed, failed, duration and the number of test failures that have been analyzed. It can also store metadata about each test run like build number, milestone and environment. It displays of graph of a project’s success rate trend over time.
+Each execution of a project’s tests is a unique test run. Cuanto will show the history of test runs for a given project, including data such as the number of tests executed, passed, failed, duration and the number of test failures that have been analyzed. It can also store metadata about each test run like build number, milestone and environment. It displays of graph of a project’s success rate trend over time.
 
 !http://ttopzone.com/cuanto/screenshots/test_run_history.png!
 
 h2. Test Analysis
 
-In the Analysis view, Cuanto allows you to view the failed tests and the output of those tests, and categorize the reason for the test failure (e.g. Bug, Environment, Test Bug, No Repro, etc.).  If a bug number is provided it can link to a defined bug system. The current owner of a test failure can be indicated and arbitrary notes can also be entered for a particular test failure.
+In the Analysis view, Cuanto allows you to view a test run's failed tests and the output of those tests, and categorize the reason for the test failure (e.g. Bug, Environment, Test Bug, No Repro, etc.).  If a bug number is provided it can link to a defined bug system. The current owner of a test failure can be indicated, and arbitrary notes can be entered for a particular test failure.  
+
+The test analysis view also allows you to sort by a number of fields (test name, failure reason, duration, bugs, owner, notes) and supports search for a subset of those fields.
 
 !http://ttopzone.com/cuanto/screenshots/analysis.png!
 
-Cuanto supports taking the analysis for a single test result and applying that analysis in bulk to other test results, so it speeds analysis when the same failure condition is responsible for a large number of failures.
+You can take the analysis of a single test result and apply it in bulk to other test results, speeding analysis when the same failure condition is responsible for a large number of failures in a test run.
 
-Cuanto tracks historical analysis for each test case, so you can easily look at the analysis for past failures of a particular test and optionally apply that analysis to the present test result.
+Cuanto tracks analysis history for each test case, so you can easily look at the analysis of past failures of a particular test and optionally choose to apply one of them to the current test result.
 
 !http://ttopzone.com/cuanto/screenshots/bulk_analysis.png!
+
+Combining search with the bulk analysis functionality provides a particularly powerful way to manage groups of related test failures. For instance, maybe ReallyBadException caused 25 test failures for a particular test run. You could easily search to narrow the result set down to just the failures that contained ReallyBadException in the test output, then apply the analysis for one of those tests, e.g. Bug 82, to all of the currently selected tests. 
 
 As analysis is entered for a test run, Cuanto keeps statistics about the test run analysis such as the distribution of failure reasons (e.g. 70% Bugs, 30% Environment) and all of the bugs referenced in the analyses and how many failures are associated with each bug.
 
 !http://ttopzone.com/cuanto/screenshots/analysis_summary.png!
 
-The test analysis view also allows you to sort by different fields (test name, failure reason, duration, bugs, owner, notes) as well as searching different fields such as test name, owner, notes and test output. 
+h2. Test Run Summary
 
-The search functionality can be particularly powerful when combined with the bulk analysis functionality. For instance, maybe ReallyBadException caused 25 test failures for a particular test run. You could easily search to narrow the result set down to just the failures that contained ReallyBadException in the test output, then apply the analysis for one of those tests, e.g. Bug 82, to all of the currently selected tests. 
+Cuanto keeps statistics about the test run analysis, including the distribution of failure reasons (e.g. 70% Bugs, 30% Environment), the referenced bugs, and the number of failures associated with each bug.
 
 h2. What’s Next?
 
