@@ -14,13 +14,13 @@ h3. Projects and Groups
 
 Cuanto allows you to aggregate related test runs into a common project, and multiple projects can be logically grouped together. For example, you might have  projects titled “Client Test Suite” and “Server Test Suite” that are both part of a “My Cool Application” group.  A group view is available to display the most recent test result summary for a group of projects.
 
-!http://ttopzone.com/cuanto/screenshots/group_view.png!
+!http://github.com/ttop/cuanto/raw/master/doc/screenshots/group_view.png!
 
 h3. Test Runs
 
 Each execution of a project’s tests is a unique test run. Cuanto will show the history of test runs for a given project, including data such as the number of tests executed, passed, failed, duration and the number of test failures that have been analyzed. It can also store metadata about each test run like build number, milestone and environment. It displays of graph of a project’s success rate trend over time.
 
-!http://ttopzone.com/cuanto/screenshots/test_run_history.png!
+!http://github.com/ttop/cuanto/raw/master/doc/screenshots/test_run_history.png!
 
 h2. Test Analysis
 
@@ -28,19 +28,19 @@ In the Analysis view, Cuanto allows you to view a test run's failed tests and th
 
 The test analysis view also allows you to sort by a number of fields (test name, failure reason, duration, bugs, owner, notes) and supports search for a subset of those fields.
 
-!http://ttopzone.com/cuanto/screenshots/analysis.png!
+!http://github.com/ttop/cuanto/raw/master/doc/screenshots/analysis.png!
 
 You can take the analysis of a single test result and apply it in bulk to other test results, speeding analysis when the same failure condition is responsible for a large number of failures in a test run.
 
 Cuanto tracks analysis history for each test case, so you can easily look at the analysis of past failures of a particular test and optionally choose to apply one of them to the current test result.
 
-!http://ttopzone.com/cuanto/screenshots/bulk_analysis.png!
+!http://github.com/ttop/cuanto/raw/master/doc/screenshots/bulk_analysis.png!
 
 Combining search with the bulk analysis functionality provides a particularly powerful way to manage groups of related test failures. For instance, maybe ReallyBadException caused 25 test failures for a particular test run. You could easily search to narrow the result set down to just the failures that contained ReallyBadException in the test output, then apply the analysis for one of those tests, e.g. Bug 82, to all of the currently selected tests. 
 
 As analysis is entered for a test run, Cuanto keeps statistics about the test run analysis such as the distribution of failure reasons (e.g. 70% Bugs, 30% Environment) and all of the bugs referenced in the analyses and how many failures are associated with each bug.
 
-!http://ttopzone.com/cuanto/screenshots/analysis_summary.png!
+!http://github.com/ttop/cuanto/raw/master/doc/screenshots/analysis_summary.png!
 
 h2. Test Run Summary
 
