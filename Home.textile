@@ -56,4 +56,4 @@ The idea for Cuanto came about as a result of the internal needs of thePlatform,
 
 h2. License
 
-Cuanto has been made available to the public under the LGPL, version 3.
+Cuanto has been made available to the public under the "LGPL, version 3":http://www.gnu.org/licenses/lgpl-3.0.txt.
