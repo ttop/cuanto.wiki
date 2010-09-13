@@ -1,3 +1,1 @@
-Welcome to the Cuanto wiki!
-
-[[Introducing Cuanto]]
+[[Introducing Cuanto]] - What can Cuanto do for me?
