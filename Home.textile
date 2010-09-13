@@ -1,3 +1,5 @@
+h1. Introducing Cuanto
+
 Cuanto is a test results repository and test results analysis application. Many organizations produce large quantities of automated test results from the regular execution of functional and integrated tests. Cuanto is a tool for storing those test results in logical groups, classifying the nature of individual test failures and providing statistic data about the test results.
 
 h2. Technology
@@ -11,7 +13,6 @@ h3. Projects and Groups
 Each logical grouping of tests is a Project and multiple Projects can be logically grouped, for instance you might have projects titled “Functional Tests” and “Integration Tests” that are both part of a “My Cool Application” group.  A group view is available to display the most recent test result summary for a group of projects.
 
 !http://ttopzone.com/cuanto/screenshots/group_view.png!
-
 h3. Test Runs
 
 Each execution of a project’s tests is called a Test Run. Cuanto will show the history of test runs for a given project, including data such as the number of tests executed, passed, failed, duration and the number of test failures that have been analyzed. It can also store metadata about each test run like build number, milestone and environment. It displays of graph of a project’s success rate trend over time.
