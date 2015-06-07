@@ -1,1 +1,0 @@
-While the source lives here at GitHub, the Cuanto project now lives at "http://cuanto.codehaus.org":http://cuanto.codehaus.org.
