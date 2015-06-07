@@ -1,1 +1,3 @@
-Welcome to the cuanto wiki!
+Welcome to the Cuanto wiki. 
+
+* 
