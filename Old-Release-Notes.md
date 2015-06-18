@@ -1,6 +1,6 @@
 # Preface
 
-These release notes are stored here for the historical record. Most of the links no longer work as codehaus.org shut down. The original release zip files are mostly lost, with the exception of Cuanto 2.8.0.  
+These release notes are stored here for the historical record. Most of the links to the original downloads no longer work as codehaus.org shut down. The original release zip files are mostly lost, with the exception of Cuanto 2.8.0.  
 
 # All Versions
 
@@ -38,11 +38,11 @@ These release notes are stored here for the historical record. Most of the links
 
 ## CUANTO 2.8 BETA 1
 
-Download: [cuanto-2.8.b1.zip](http://dist.codehaus.org/cuanto/cuanto-2.8.b1.zip)
-Built from commit: 2e0acfada15c4523da0f0aed8c3f72a6f3698b7f
-MD5: f30b60c5c0c0e31384dd41780ea60c92
-SHA1: 11cdaa9aee93b9167c6200786c7b757251fc4654
-Release Date: 9 Feb 2011
+* Download: [cuanto-2.8.b1.zip](http://dist.codehaus.org/cuanto/cuanto-2.8.b1.zip)
+* Built from commit: 2e0acfada15c4523da0f0aed8c3f72a6f3698b7f
+* MD5: f30b60c5c0c0e31384dd41780ea60c92
+* SHA1: 11cdaa9aee93b9167c6200786c7b757251fc4654
+* Release Date: 9 Feb 2011
 
 ### RELEASE NOTES
 
