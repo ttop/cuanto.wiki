@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/ttop/cuanto/master/grails/web-app/images/logos/cuanto-logo-128.png)
 # Track Your Tests
 
 Cuanto is a test tracking and analysis tool that stores the history of all your test results along side your analysis of those results.
