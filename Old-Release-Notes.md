@@ -6,7 +6,7 @@ These release notes are stored here for the historical record. Most of the links
 
 ## CUANTO 2.8.0
 
-* Download: [cuanto-2.8.0.zip](https://github.com/ttop/cuanto/releases/download/untagged-00c9398d0b002ea9733b/cuanto-2.8.0.zip)
+* Download: [cuanto-2.8.0.zip](https://github.com/ttop/cuanto/releases/download/2.8.0.0/cuanto-2.8.0.zip)
 * Built from commit: ca030d132c39563fba1428be2c145ac3c7e73e8c
 * MD5: 32406f78174e7a46bedf361de8114887
 * SHA1: 2121c9582b06a966754c60e053849c1ba1cd1071
