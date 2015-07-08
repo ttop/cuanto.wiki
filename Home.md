@@ -33,6 +33,10 @@ Not only can you track the history of test runs, you can also track the history 
 
 Cuanto is a web application that can be used simultaneously for many test projects. You can submit all of your automated test results to Cuanto using a REST/JSON API, a Java API or an ant task. Cuanto can be a central location for all of your organization's test results, analysis and histories for all your projects.
 
+### Download
+
+You can find the latest official release on the [releases page](https://github.com/ttop/cuanto/releases). See INSTALL.html inside the downloaded release package for installation instructions.
+
 ### Additional Resources:
 
 * [Cuanto JSON API](https://github.com/ttop/cuanto/wiki/Cuanto-JSON-API)
