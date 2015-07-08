@@ -35,7 +35,7 @@ Cuanto is a web application that can be used simultaneously for many test projec
 
 ### Download
 
-You can find the latest official release on the [releases page](https://github.com/ttop/cuanto/releases). See INSTALL.html inside the downloaded release package for installation instructions.
+You can find the latest official release on the [releases page](https://github.com/ttop/cuanto/releases). See INSTALL.html inside the downloaded release package for installation instructions or view the [instructions on github](https://github.com/ttop/cuanto/blob/master/INSTALL.mkdn).
 
 ### Additional Resources:
 
